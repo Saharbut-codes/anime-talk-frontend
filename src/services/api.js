@@ -1,7 +1,7 @@
 import axios from 'axios';
 
-// ✅ Kashaf ka IP - UPDATED
-const API_BASE_URL = 'http://10.30.56.140:8000';
+const BACKEND_IP = '10.30.56.140'; // yahan IP change karna
+const API_BASE_URL = `http://${BACKEND_IP}:8000`;
 
 const api = axios.create({
   baseURL: API_BASE_URL,
