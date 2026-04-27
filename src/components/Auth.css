@@ -1,0 +1,101 @@
+.auth-container {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.auth-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 24px;
+  padding: 48px 40px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+.auth-icon {
+  font-size: 64px;
+  margin-bottom: 20px;
+}
+
+.auth-card h1 {
+  color: #414A37;
+  margin-bottom: 10px;
+  font-size: 32px;
+  font-family: 'Georgia', serif;
+}
+
+.tagline {
+  color: #99744A;
+  margin-bottom: 32px;
+  font-size: 14px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 14px 16px;
+  margin: 10px 0;
+  border: 1.5px solid rgba(153, 116, 74, 0.2);
+  border-radius: 12px;
+  font-size: 15px;
+  transition: all 0.2s;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.auth-card input:focus {
+  outline: none;
+  border-color: #99744A;
+  box-shadow: 0 0 0 3px rgba(153, 116, 74, 0.1);
+}
+
+.auth-card button[type="submit"] {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #414A37, #99744A);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.2s;
+}
+
+.auth-card button[type="submit"]:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(65, 74, 55, 0.3);
+}
+
+.auth-card button[type="submit"]:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.switch {
+  margin-top: 24px;
+  color: #99744A;
+  font-size: 14px;
+}
+
+.switch button {
+  background: none;
+  border: none;
+  color: #414A37;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: underline;
+  margin-left: 5px;
+}
+
+.switch button:hover {
+  color: #99744A;
+}
+
+.error {
+  color: #e74c3c;
+  font-size: 13px;
+  margin-top: 10px;
+  text-align: left;
+}
